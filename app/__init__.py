@@ -1,0 +1,1 @@
+"""AmaziCare application package."""

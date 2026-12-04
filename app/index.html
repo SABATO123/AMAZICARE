@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Synthetic clinic appointment availability demo">
+  <title>AmaziCare | Community clinic availability</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">COMMUNITY CARE · DEMONSTRATION</p>
+      <h1>AmaziCare</h1>
+      <p class="intro">Find a convenient appointment at a participating clinic.</p>
+    </header>
+    <section aria-labelledby="appointments-title">
+      <div class="section-heading">
+        <h2 id="appointments-title">Available appointments</h2>
+        <span id="status" role="status">Loading availability…</span>
+      </div>
+      <div id="appointments" class="cards"></div>
+    </section>
+    <footer>
+      <strong>Demo only.</strong> Appointment information is fictional. Do not
+      enter personal, medical, or other sensitive information.
+    </footer>
+  </main>
+</body>
+</html>
