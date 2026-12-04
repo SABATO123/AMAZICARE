@@ -1,0 +1,25 @@
+[Unit]
+Description=AmaziCare demonstration availability service
+After=network.target
+
+[Service]
+Type=simple
+User=amazicare
+Group=amazicare
+WorkingDirectory=/opt/amazicare
+Environment=APP_NAME=AmaziCare
+Environment=PORT=8080
+ExecStart=/usr/bin/python3 -m app.server
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectControlGroups=true
+ProtectKernelModules=true
+LockPersonality=true
+
+[Install]
+WantedBy=multi-user.target
