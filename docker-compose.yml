@@ -1,0 +1,16 @@
+services:
+  amazicare:
+    build: .
+    image: amazicare:1.0.0
+    container_name: amazicare
+    ports:
+      - "18080:8080"
+    environment:
+      APP_NAME: AmaziCare
+      PORT: "8080"
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
